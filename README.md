@@ -28,7 +28,7 @@ Personal portfolio website showcasing software development, spatial computing, s
 - **Antigravity 2.0:** Outdoor endurance training & location-based WebAR / camera-overlay HUD platform developed for Dr. Kristin Altmeyer's course.
 - **Ace Your Interview:** Interactive branching scenario training module built in Articulate Storyline 360.
 - **Interactive Museum of Personal Growth:** Gamified Genially microlearning experience hosted via `modules/museum/index.html`.
-- **EduCon (working title: EdNet):** Cross-platform on-demand peer tutoring & mentorship app built with Flutter, Dart, Firebase (Auth, Cloud Firestore, Storage), and BLoC state management.
+- **EduCon:** Cross-platform on-demand peer tutoring & mentorship app built with Flutter, Dart, Firebase (Auth, Cloud Firestore, Storage), and BLoC state management.
 
 ---
 Hosted on GitHub Pages.
